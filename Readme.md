@@ -47,7 +47,7 @@ Frente a estas limitaciones, surge la necesidad de desarrollar un sistema automa
 
 | Photo | Name | Role |
 |:---:|:---:|:---|
-| <img src="Resources/Jose-Vilchez.jpeg" width=""> | **Jose Ignacio Vilchez Cayetano** | Responsable del desarrollo e integración del proyecto: electrónica, programación, óptica y diseño mecánico. |
+| <img src="Resources/Jose-Vilchez.jpeg" width="350"> | **Jose Ignacio Vilchez Cayetano** | Responsable del desarrollo e integración del proyecto: electrónica, programación, óptica y diseño mecánico. |
 
 ---
 
